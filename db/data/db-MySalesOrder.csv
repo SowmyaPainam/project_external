@@ -1,0 +1,6 @@
+sid,SalesOrderType,CustomerID,CustomerName,OrderDate,DeliveryDate,Currency,TotalAmount,Status
+1001,OR,CUST001,ABC Retail Pvt Ltd,2025-01-05,2025-01-10,INR,25000.00,New
+1002,OR,CUST002,XYZ Traders,2025-01-06,2025-01-12,INR,42000.50,Accepted
+1003,RE,CUST003,Global Supplies,2025-01-07,2025-01-15,USD,1800.75,Rejected
+1004,OR,CUST004,NextGen Solutions,2025-01-08,2025-01-14,EUR,5600.00,In Process
+1005,OR,CUST005,Reliable Enterprises,2025-01-09,2025-01-18,INR,98000.00,Delivered
